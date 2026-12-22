@@ -12,10 +12,7 @@
       "modpackZipUrl": "https://github.com/J0KMB/guevonegroassets-7k2m67/releases/download/files/instances__renders__modpack-1.0.0.zip",
       "version": "1.0.0",
       "status": "current",
-      "visibility": "restricted",
-      "allowedUsers": [
-        "J0KM_"
-      ]
+      "visibility": "public"
     }
   ]
 }
