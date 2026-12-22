@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "messages": {
+    "title": "Acceso Restringido",
+    "subtitle": "Tu cuenta ({username}) no está en la whitelist de J Studio.",
+    "hint": "Si acabas de ser agregado, presiona intentar de nuevo. Si no, contacta al staff.",
+    "retryButton": "Intentar de nuevo",
+    "switchAccountButton": "Cambiar de cuenta"
+  },
+  "allowedUsers": [
+    "J0KM_"
+  ]
+}
