@@ -3,7 +3,7 @@
     {
       "id": "renders",
       "name": "RENDERS",
-      "minecraftVersion": "23.3",
+      "minecraftVersion": "26.3",
       "loader": "fabric",
       "loaderVersion": "0.20.1",
       "iconUrl": "https://raw.githubusercontent.com/J0KMB/guevonegroassets-7k2m67/HEAD/public/instances/renders/icon-e4822ae9.png",
