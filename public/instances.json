@@ -1,3 +1,19 @@
 {
-  "instances": []
+  "instances": [
+    {
+      "id": "renders",
+      "name": "RENDERS",
+      "minecraftVersion": "23.3",
+      "loader": "fabric",
+      "loaderVersion": "0.20.1",
+      "iconUrl": "https://raw.githubusercontent.com/J0KMB/guevonegroassets-7k2m67/HEAD/public/instances/renders/icon-e4822ae9.png",
+      "bannerUrl": "https://raw.githubusercontent.com/J0KMB/guevonegroassets-7k2m67/HEAD/public/instances/renders/banner-2903d010.png",
+      "description": "",
+      "modpackZipUrl": "https://github.com/J0KMB/guevonegroassets-7k2m67/releases/download/files/instances__renders__modpack-1.0.0.zip",
+      "version": "1.0.0",
+      "status": "current",
+      "visibility": "restricted",
+      "allowedUsers": []
+    }
+  ]
 }
