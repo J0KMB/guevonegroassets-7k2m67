@@ -1,18 +1,3 @@
 {
-  "instances": [
-    {
-      "id": "mohamed-alid",
-      "name": "MOHAMED ALID",
-      "minecraftVersion": "26.3",
-      "loader": "fabric",
-      "loaderVersion": "0.19.5",
-      "iconUrl": "https://raw.githubusercontent.com/J0KMB/guevonegroassets-7k2m67/HEAD/public/instances/mohamed-alid/icon-ca197a4b.jpg",
-      "bannerUrl": "https://raw.githubusercontent.com/J0KMB/guevonegroassets-7k2m67/HEAD/public/instances/mohamed-alid/banner-a352e6af.png",
-      "description": "megustanlospenesnegrosyaltos",
-      "modpackZipUrl": "https://github.com/J0KMB/guevonegroassets-7k2m67/releases/download/files/instances__mohamed-alid__modpack-1.0.0.zip",
-      "version": "1.0.0",
-      "status": "current",
-      "visibility": "public"
-    }
-  ]
+  "instances": []
 }
