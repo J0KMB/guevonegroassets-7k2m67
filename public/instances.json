@@ -13,7 +13,9 @@
       "version": "1.0.0",
       "status": "current",
       "visibility": "restricted",
-      "allowedUsers": []
+      "allowedUsers": [
+        "J0KM_"
+      ]
     }
   ]
 }
